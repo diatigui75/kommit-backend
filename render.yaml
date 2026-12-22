@@ -23,7 +23,6 @@ services:
   - type: web
     name: kommit-backend-diatigui-prod
     runtime: node
-    plan: free
     branch: main
     autoDeploy: true
     buildCommand: pnpm install --frozen-lockfile && pnpm build
